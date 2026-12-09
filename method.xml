@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.bijoy71.ime.SettingsActivity"
+    android:supportsSwitchingToNextInputMethod="true">
+    <subtype
+        android:label="Bijoy 71 · বাংলা (Phonetic)"
+        android:imeSubtypeLocale="bn_BD"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="English (QWERTY)"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="中文 (Pinyin)"
+        android:imeSubtypeLocale="zh_CN"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="हिन्दी (Hindi)"
+        android:imeSubtypeLocale="hi_IN"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="العربية (Arabic)"
+        android:imeSubtypeLocale="ar_SA"
+        android:imeSubtypeMode="keyboard" />
+</input-method>
